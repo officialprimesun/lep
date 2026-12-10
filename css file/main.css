@@ -1,0 +1,374 @@
+/* ============================================================
+   LENS EYE PLUS - MAIN STYLESHEET
+   Sections: HOME NAVBAR + HOME HERO
+============================================================ */
+
+
+/* ============================================================
+   01. BASE STYLES
+============================================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--lep-color-background);
+  color: var(--lep-color-text);
+  font-family: var(--lep-font-family);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+
+/* ============================================================
+   02. HOME - NAVBAR
+============================================================ */
+
+.lep-home-nav {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  min-height: var(--lep-header-height);
+  margin: 0;
+  background: var(--lep-color-navy);
+  color: var(--lep-color-white);
+  box-shadow: var(--lep-shadow-header);
+}
+
+.lep-home-nav-inner {
+  width: min(1760px, calc(100% - 96px));
+  min-height: var(--lep-header-height);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.lep-home-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+.lep-home-brand-logo {
+  display: inline-block;
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;
+
+  background-image: url("../assets/logo/nav_logo.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.lep-home-brand-name {
+  margin: 0;
+  color: var(--lep-color-white);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
+
+.lep-home-nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: clamp(24px, 2.2vw, 42px);
+}
+
+.lep-home-nav-link {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 160ms ease;
+}
+
+.lep-home-nav-link:hover,
+.lep-home-nav-link:focus-visible {
+  color: var(--lep-color-white);
+}
+
+
+/* ============================================================
+   03. HOME - HERO SECTION
+============================================================ */
+
+.lep-home-hero {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: 790px;
+  min-height: 480px;
+  margin: 0;
+  overflow: hidden;
+  background: #08264B;
+  color: #FFFFFF;
+}
+
+
+/* Main Clear Video */
+
+.lep-home-hero-video {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 50%;
+  transform: scale(1.1);
+  transform-origin: center center;
+}
+
+
+/* Left Blurred Video */
+
+.lep-home-hero-blur {
+  position: absolute;
+  inset: 0 auto 0 0;
+  z-index: -2;
+  width: 52%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.lep-home-hero-blur-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 50%;
+  filter: blur(14px);
+  transform: scale(1.1);
+  transform-origin: center center;
+}
+
+
+/* Hero Overlay */
+
+.lep-home-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(90deg,
+      rgba(8, 38, 75, 0.48) 0%,
+      rgba(8, 38, 75, 0.20) 48%,
+      transparent 75%);
+}
+
+
+/* Hero Main Layout */
+
+.lep-home-hero-inner {
+  position: relative;
+  z-index: 1;
+  width: min(1760px, calc(100% - 96px));
+  height: 100%;
+  min-height: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+}
+
+
+/* Left Content */
+
+.lep-home-hero-content {
+  width: 100%;
+  max-width: 620px;
+  padding: 50px 20px 65px 0;
+}
+
+.lep-home-hero-tag {
+  display: inline-block;
+  margin-bottom: 22px;
+  color: #DCEBFA;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.lep-home-hero-title {
+  margin: 0;
+  color: #FFFFFF;
+  font-size: clamp(42px, 4.2vw, 72px);
+  line-height: 1.08;
+  font-weight: 700;
+  letter-spacing: -1.8px;
+}
+
+.lep-home-hero-title span {
+  display: block;
+  color: #D9E9FA;
+}
+
+.lep-home-hero-description {
+  max-width: 540px;
+  margin: 24px 0 30px;
+  color: rgba(255, 255, 255, 0.87);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+
+/* Hero Buttons */
+
+.lep-home-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.lep-home-hero-button {
+  min-height: 52px;
+  padding: 0 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  border-radius: 6px;
+  background: #FFFFFF;
+  color: #08264B;
+  font-size: 14px;
+  font-weight: 700;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.lep-home-hero-button:hover {
+  background: #DCEBFA;
+  transform: translateY(-3px);
+}
+
+.lep-home-hero-button span {
+  font-size: 20px;
+}
+
+.lep-home-hero-link {
+  padding-bottom: 5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.65);
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.lep-home-hero-link:hover {
+  color: #D9E9FA;
+}
+
+
+/* Hero Bottom Note */
+
+.lep-home-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 42px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.lep-home-hero-note-dot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #FFFFFF;
+}
+
+
+/* Hero Scroll Indicator */
+
+.lep-home-hero-scroll {
+  position: absolute;
+  right: max(48px, calc((100% - 1760px) / 2));
+  bottom: 25px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  transform: none;
+}
+
+.lep-home-hero-scroll-line {
+  width: 35px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+
+/* ============================================================
+   04. HOME - REVEAL ANIMATION
+============================================================ */
+
+.lep-home-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.lep-home-motion-ready .lep-home-reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.9s ease,
+    transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.lep-home-motion-ready .lep-home-reveal.lep-home-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.lep-home-hero-title {
+  transition-delay: 0.12s;
+}
+
+.lep-home-hero-description {
+  transition-delay: 0.24s;
+}
+
+.lep-home-hero-actions {
+  transition-delay: 0.36s;
+}
+
+.lep-home-hero-note {
+  transition-delay: 0.48s;
+}
+
+.lep-home-hero-scroll {
+  transition-delay: 0.55s;
+}

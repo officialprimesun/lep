@@ -1,0 +1,37 @@
+:root {
+  /* Brand colors */
+  --lep-color-snow: #F8FAFC;
+  --lep-color-white: #FFFFFF;
+  --lep-color-black: #171A1F;
+  --lep-color-black-soft: rgba(0, 0, 0, 0.87);
+  --lep-color-navy: #022553;
+  --lep-color-navy-deep: #0D1E33;
+
+  /* Neutral colors */
+  --lep-color-gray: #777F89;
+  --lep-color-gray-light: rgba(0, 0, 0, 0.13);
+  --lep-color-gray-soft: #E8ECF1;
+  --lep-color-gray-pale: #F1F3F6;
+
+  /* Semantic colors */
+  --lep-color-text: var(--lep-color-black-soft);
+  --lep-color-text-muted: var(--lep-color-gray);
+  --lep-color-background: var(--lep-color-snow);
+  --lep-color-surface: var(--lep-color-white);
+  --lep-color-border: var(--lep-color-gray-light);
+  --lep-color-primary: var(--lep-color-navy);
+  --lep-color-primary-hover: var(--lep-color-navy-deep);
+
+  /* Layout */
+  --lep-container-width: 1200px;
+  --lep-header-height: 78px;
+
+  /* Shape and effects */
+  --lep-radius-small: 6px;
+  --lep-radius-medium: 12px;
+  --lep-radius-large: 20px;
+  --lep-shadow-header: 0 2px 14px rgba(13, 30, 51, 0.08);
+
+  /* Typography */
+  --lep-font-family: Arial, Helvetica, sans-serif;
+}

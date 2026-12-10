@@ -1,0 +1,407 @@
+/* ============================================================
+   LENS EYE PLUS - RESPONSIVE STYLESHEET
+   Sections: HOME NAVBAR + HOME HERO
+
+   1600px - Wide Desktop
+   1200px - Laptop
+   900px  - Tablet
+   700px  - Small Tablet
+   600px  - Mobile
+   380px  - Small Mobile
+============================================================ */
+
+
+/* ============================================================
+   1600px - WIDE DESKTOP
+============================================================ */
+
+@media (min-width: 1601px) {
+
+    .lep-home-nav-inner,
+    .lep-home-hero-inner {
+        width: min(1760px, calc(100% - 160px));
+    }
+
+}
+
+
+/* ============================================================
+   1200px - LAPTOP
+============================================================ */
+
+@media (max-width: 1200px) {
+
+    /* HOME - NAVBAR */
+
+    .lep-home-nav-inner {
+        width: calc(100% - 64px);
+        gap: 28px;
+    }
+
+    .lep-home-brand {
+        gap: 14px;
+    }
+
+    .lep-home-brand-logo {
+        width: 120px;
+        height: 85px;
+    }
+
+    .lep-home-nav-links {
+        gap: 24px;
+    }
+
+    .lep-home-nav-link {
+        font-size: 14px;
+    }
+
+
+    /* HOME - HERO */
+
+    .lep-home-hero-inner {
+        width: calc(100% - 64px);
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    }
+
+    .lep-home-hero-content {
+        max-width: 520px;
+    }
+
+    .lep-home-hero-title {
+        font-size: clamp(40px, 5vw, 58px);
+    }
+
+    .lep-home-hero-description {
+        font-size: 15px;
+    }
+
+    .lep-home-hero-scroll {
+        right: 32px;
+    }
+
+}
+
+
+/* ============================================================
+   900px - TABLET
+============================================================ */
+
+@media (max-width: 900px) {
+
+    /* HOME - NAVBAR */
+
+    .lep-home-nav-inner {
+        width: calc(100% - 48px);
+        gap: 18px;
+    }
+
+    .lep-home-brand-logo {
+        width: 100px;
+        height: 75px;
+    }
+
+    .lep-home-brand-name {
+        font-size: 18px;
+    }
+
+    .lep-home-nav-links {
+        gap: 16px;
+    }
+
+    .lep-home-nav-link {
+        font-size: 13px;
+    }
+
+
+    /* HOME - HERO */
+
+    .lep-home-hero {
+        height: 620px;
+        min-height: 620px;
+    }
+
+    .lep-home-hero-inner {
+        width: calc(100% - 56px);
+        grid-template-columns: minmax(0, 1fr) minmax(0, 0.75fr);
+    }
+
+    .lep-home-hero-content {
+        padding: 55px 10px 80px 0;
+    }
+
+    .lep-home-hero-title {
+        font-size: clamp(38px, 5.5vw, 50px);
+    }
+
+    .lep-home-hero-description {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .lep-home-hero-blur {
+        width: 62%;
+    }
+
+    .lep-home-hero-scroll {
+        right: 28px;
+    }
+
+}
+
+
+/* ============================================================
+   700px - SMALL TABLET / MOBILE NAVIGATION
+============================================================ */
+
+@media (max-width: 700px) {
+
+    /* HOME - NAVBAR */
+
+    .lep-home-nav-inner {
+        width: calc(100% - 36px);
+        padding: 12px 0 15px;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .lep-home-brand {
+        gap: 12px;
+    }
+
+    .lep-home-brand-logo {
+        width: 75px;
+        height: 65px;
+    }
+
+    .lep-home-brand-name {
+        font-size: 18px;
+    }
+
+    .lep-home-nav-links {
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 12px 22px;
+    }
+
+    .lep-home-nav-link {
+        font-size: 13px;
+    }
+
+
+    /* HOME - HERO */
+
+    .lep-home-hero {
+        height: 620px;
+        min-height: 620px;
+    }
+
+    .lep-home-hero-inner {
+        width: calc(100% - 48px);
+        grid-template-columns: 1fr;
+    }
+
+    .lep-home-hero-content {
+        max-width: 520px;
+    }
+
+}
+
+
+/* ============================================================
+   600px - MOBILE
+============================================================ */
+
+@media (max-width: 600px) {
+
+    /* HOME - NAVBAR */
+
+    .lep-home-nav-inner {
+        width: calc(100% - 28px);
+        gap: 10px;
+    }
+
+    .lep-home-brand-logo {
+        width: 65px;
+        height: 58px;
+    }
+
+    .lep-home-brand-name {
+        font-size: 17px;
+    }
+
+    .lep-home-nav-links {
+        gap: 12px 17px;
+    }
+
+    .lep-home-nav-link {
+        font-size: 12px;
+    }
+
+
+    /* HOME - HERO */
+
+    .lep-home-hero {
+        height: 620px;
+        min-height: 620px;
+    }
+
+    .lep-home-hero-video {
+        object-position: 65% center;
+        transform: scale(1.18);
+    }
+
+    .lep-home-hero-blur {
+        width: 72%;
+    }
+
+    .lep-home-hero-blur-video {
+        object-position: 65% center;
+        filter: blur(16px);
+        transform: scale(1.18);
+    }
+
+    .lep-home-hero::before {
+        background: linear-gradient(90deg,
+                rgba(8, 38, 75, 0.78) 0%,
+                rgba(8, 38, 75, 0.55) 65%,
+                rgba(8, 38, 75, 0.15) 100%);
+    }
+
+    .lep-home-hero-inner {
+        width: calc(100% - 40px);
+        min-height: 620px;
+        grid-template-columns: 1fr;
+        align-items: center;
+    }
+
+    .lep-home-hero-content {
+        max-width: 100%;
+        padding: 60px 0 85px;
+    }
+
+    .lep-home-hero-tag {
+        margin-bottom: 18px;
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .lep-home-hero-title {
+        font-size: clamp(36px, 9vw, 48px);
+        line-height: 1.1;
+        letter-spacing: -1px;
+    }
+
+    .lep-home-hero-description {
+        max-width: 420px;
+        margin: 20px 0 26px;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .lep-home-hero-actions {
+        gap: 18px;
+    }
+
+    .lep-home-hero-button {
+        min-height: 46px;
+        padding: 0 18px;
+        font-size: 13px;
+    }
+
+    .lep-home-hero-link {
+        font-size: 13px;
+    }
+
+    .lep-home-hero-note {
+        margin-top: 30px;
+        font-size: 11px;
+    }
+
+    .lep-home-hero-scroll {
+        right: 20px;
+        bottom: 18px;
+        font-size: 9px;
+    }
+
+}
+
+
+/* ============================================================
+   380px - SMALL MOBILE
+============================================================ */
+
+@media (max-width: 380px) {
+
+    /* HOME - NAVBAR */
+
+    .lep-home-nav-inner {
+        width: calc(100% - 24px);
+    }
+
+    .lep-home-brand-logo {
+        width: 56px;
+        height: 52px;
+    }
+
+    .lep-home-brand-name {
+        font-size: 16px;
+    }
+
+    .lep-home-nav-links {
+        gap: 10px 13px;
+    }
+
+    .lep-home-nav-link {
+        font-size: 11px;
+    }
+
+
+    /* HOME - HERO */
+
+    .lep-home-hero {
+        height: 600px;
+        min-height: 600px;
+    }
+
+    .lep-home-hero-inner {
+        width: calc(100% - 32px);
+        min-height: 600px;
+    }
+
+    .lep-home-hero-content {
+        padding: 50px 0 75px;
+    }
+
+    .lep-home-hero-title {
+        font-size: 35px;
+    }
+
+    .lep-home-hero-description {
+        font-size: 13px;
+    }
+
+    .lep-home-hero-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+}
+
+
+/* ============================================================
+   ACCESSIBILITY - REDUCED MOTION
+============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .lep-home-hero *,
+    .lep-home-hero *::before,
+    .lep-home-hero *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
