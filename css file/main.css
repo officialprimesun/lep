@@ -18,7 +18,7 @@ html {
 
 body {
   margin: 0;
-  background: var(--lep-color-background);
+  background: var(--lep-color-black-soft);
   color: var(--lep-color-text);
   font-family: var(--lep-font-family);
 }
@@ -122,6 +122,7 @@ video {
   overflow: hidden;
   background: #08264B;
   color: #FFFFFF;
+  top: -90px;
 }
 
 
@@ -135,7 +136,7 @@ video {
   height: 100%;
   object-fit: cover;
   object-position: center 50%;
-  transform: scale(1.1);
+  /* transform: scale(1.3); */
   transform-origin: center center;
 }
 
@@ -162,7 +163,7 @@ video {
   object-fit: cover;
   object-position: center 50%;
   filter: blur(14px);
-  transform: scale(1.1);
+  /* transform: scale(1.3); */
   transform-origin: center center;
 }
 
@@ -372,3 +373,306 @@ video {
 .lep-home-hero-scroll {
   transition-delay: 0.55s;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ============================================================
+   05. HOME - SEO CONTENT SECTION
+============================================================ */
+
+.lep-home-seo {
+    width: 100%;
+    padding: 90px 24px;
+    background: var(--lep-color-background);
+    color: var(--lep-color-text);
+}
+
+.lep-home-seo-container {
+    width: min(1200px, 100%);
+    margin: 0 auto;
+}
+
+.lep-home-seo-intro {
+    max-width: 850px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.lep-home-seo-label {
+    display: inline-block;
+    margin-bottom: 16px;
+    color: var(--lep-color-primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.lep-home-seo h2 {
+    margin: 0 0 20px;
+    color: var(--lep-color-navy);
+    font-size: clamp(25px, 3vw, 36px);
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+.lep-home-seo h3 {
+    margin: 0 0 12px;
+    color: var(--lep-color-navy);
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.lep-home-seo p {
+    margin: 0 0 16px;
+    color: var(--lep-color-text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.lep-home-seo-block {
+    padding: 35px 0;
+    border-top: 1px solid var(--lep-color-border);
+}
+
+.lep-home-seo-block > p {
+    max-width: 900px;
+}
+
+.lep-home-seo-stores {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 25px;
+}
+
+.lep-home-seo-stores > div {
+    padding: 28px;
+    border: 1px solid var(--lep-color-border);
+    border-radius: var(--lep-radius-medium);
+    background: var(--lep-color-surface);
+    box-shadow: 0 5px 20px rgba(13, 30, 51, 0.04);
+}
+
+
+/* ============================================================
+   END HOME SEO CONTENT
+============================================================ */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ========================================================================================================================= */
+
+
+/* ============================================================
+   06. HOME - PROFESSIONAL FOOTER
+============================================================ */
+
+.lep-home-footer {
+    width: 100%;
+    padding: 70px 48px 0;
+    background: var(--lep-color-black-soft);
+    color: var(--lep-color-white);
+}
+
+.lep-home-footer-container {
+    width: min(1500px, 100%);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr 0.9fr 1.2fr;
+    gap: 55px;
+    padding-bottom: 55px;
+}
+
+.lep-home-footer-brand {
+    max-width: 340px;
+}
+
+.lep-home-footer-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+    color: var(--lep-color-white);
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.lep-home-footer-logo-icon {
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    background-image: url("../assets/logo/nav_logo.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.lep-home-footer-brand-description,
+.lep-home-footer-location p,
+.lep-home-footer-connect-text p {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.lep-home-footer-brand-tag {
+    display: inline-block;
+    margin-top: 12px;
+    color: #DCEBFA;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.lep-home-footer-column h2,
+.lep-home-footer-connect-text h2 {
+    margin: 0 0 24px;
+    color: var(--lep-color-white);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.lep-home-footer-column ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.lep-home-footer-column li {
+    margin-bottom: 15px;
+}
+
+.lep-home-footer-column li a {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.lep-home-footer-column li a:hover {
+    color: var(--lep-color-white);
+}
+
+.lep-home-footer-location {
+    margin-bottom: 20px;
+}
+
+.lep-home-footer-location h3 {
+    margin: 0 0 7px;
+    color: var(--lep-color-white);
+    font-size: 14px;
+}
+
+.lep-home-footer-location p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.lep-home-footer-service {
+    margin-top: 20px;
+    color: #DCEBFA;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.7;
+}
+
+.lep-home-footer-connect {
+    width: min(1500px, 100%);
+    margin: 0 auto;
+    padding: 28px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.17);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.17);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.lep-home-footer-connect-text h2 {
+    margin-bottom: 8px;
+}
+
+.lep-home-footer-connect-text p {
+    margin: 0;
+}
+
+.lep-home-footer-social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.lep-home-footer-social a {
+    padding: 12px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: var(--lep-radius-small);
+    color: var(--lep-color-white);
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.lep-home-footer-social a:hover {
+    background: var(--lep-color-white);
+    color: var(--lep-color-navy);
+}
+
+.lep-home-footer-bottom {
+    width: min(1500px, 100%);
+    margin: 0 auto;
+    padding: 22px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.lep-home-footer-bottom p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* END PROFESSIONAL FOOTER */
