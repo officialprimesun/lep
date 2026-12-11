@@ -15,7 +15,7 @@
    1600px - WIDE DESKTOP
 ============================================================ */
 
-@media (min-width: 1601px) {
+@media (min-width: 1600px) {
 
     .lep-home-nav-inner,
     .lep-home-hero-inner {
@@ -58,6 +58,8 @@
 
     /* HOME - HERO */
 
+
+
     .lep-home-hero-inner {
         width: calc(100% - 64px);
         grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
@@ -77,6 +79,16 @@
 
     .lep-home-hero-scroll {
         right: 32px;
+    }
+
+
+
+
+    /* ----- FOOTER ------------------------------------------- */
+
+    .lep-home-footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 45px;
     }
 
 }
@@ -206,6 +218,51 @@
         max-width: 520px;
     }
 
+
+
+
+    /* ----------------------------- FOOTER ------------------------------------ */
+
+        .lep-home-footer {
+        padding: 55px 24px 0;
+    }
+
+    .lep-home-footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 22px;
+        padding-bottom: 40px;
+    }
+
+    .lep-home-footer-brand {
+        grid-column: 1 / -1;
+        max-width: 100%;
+    }
+
+    .lep-home-footer-logo {
+        font-size: 19px;
+    }
+
+    .lep-home-footer-column h2 {
+        font-size: 15px;
+        margin-bottom: 18px;
+    }
+
+    .lep-home-footer-column li a {
+        font-size: 13px;
+    }
+
+    .lep-home-footer-connect {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 25px 0;
+    }
+
+    .lep-home-footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px 0;
+    }
+
 }
 
 
@@ -245,6 +302,8 @@
     .lep-home-hero {
         height: 620px;
         min-height: 620px;
+        top: -40px;
+
     }
 
     .lep-home-hero-video {
@@ -363,6 +422,8 @@
     .lep-home-hero {
         height: 600px;
         min-height: 600px;
+        top: -30px;
+
     }
 
     .lep-home-hero-inner {
@@ -388,6 +449,34 @@
         gap: 16px;
     }
 
+
+
+    /* ----------------------------- FOOTER ------------------------------------------ */
+
+      .lep-home-footer {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .lep-home-footer-container {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .lep-home-footer-brand {
+        grid-column: auto;
+    }
+
+    .lep-home-footer-social {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .lep-home-footer-social a {
+        text-align: center;
+    }
+
+    /* ************************************************************************************************************************ */
 }
 
 
@@ -405,3 +494,17 @@
     }
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
