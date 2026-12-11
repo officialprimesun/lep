@@ -1,9 +1,10 @@
 :root {
   /* Brand colors */
-  --lep-color-snow: #F8FAFC;
+  /* --lep-color-snow: #F8FAFC; */
+  --lep-color-snow: #c1c1c1;
   --lep-color-white: #FFFFFF;
   --lep-color-black: #171A1F;
-  --lep-color-black-soft: rgba(0, 0, 0, 0.87);
+  --lep-color-black-soft: rgba(1, 1, 1, 0.67);
   --lep-color-navy: #022553;
   --lep-color-navy-deep: #0D1E33;
 
